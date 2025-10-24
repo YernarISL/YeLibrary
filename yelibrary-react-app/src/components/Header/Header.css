@@ -1,0 +1,62 @@
+.arrow-down {
+  width: 0; 
+  height: 0; 
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 10px solid #fff;
+}
+
+.lang-text-icon {
+    display: flex;
+    gap: 8px;
+}
+
+.lang-selector-btn {
+    width: 250px;
+    height: 70px;
+    font-size: 20px;
+    font-weight: 800;
+    border-radius: 15px;
+    background: rgba(145, 70, 255, 0.80);
+    color: #fff;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+}
+
+.main-header-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 32px 24px;
+    background-color: #1C112B;
+    border-radius: 15px;
+    margin-top: 32px;
+    color: #fff;
+}
+
+.profile-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile-logo span {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.profile-ellipse {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #A34DFF 2.48%, #6E32B9 101.74%);
+    font-size: 32px;
+    font-weight: 700;
+}

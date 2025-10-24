@@ -1,0 +1,46 @@
+.search-result-container {
+    background-color: #0E0B15;
+    padding: 0 120px;
+    height: 3000px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.game-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 0;
+  width: 80%;
+}
+
+.game-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #1b1b1b;
+  border-radius: 12px;
+  padding: 10px;
+  color: #fff;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.game-item:hover {
+  transform: scale(1.05);
+}
+
+.game-image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.pagination-controls {
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}

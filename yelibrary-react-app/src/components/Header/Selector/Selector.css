@@ -1,0 +1,13 @@
+.selector {
+    font-size: 1em;
+    font-weight: 275;
+    border-radius: 30px;
+    border: none;
+    width: 120px;
+    height: 50px;
+    padding: 0 16px;
+}
+
+.selector:focus {
+    outline: none;
+}
