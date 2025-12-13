@@ -1,0 +1,43 @@
+.game-details-page-wrapper {
+  color: #fff;
+  background-color: #0e0b15;
+  min-height: 750px;
+}
+
+.game-details-container {
+  display: flex;
+  flex-direction: row;
+  padding: 32px;
+  gap:32px;
+}
+
+.game-details-left-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.game-cover-image {
+  width: 552px;
+  height: 604px;
+  object-fit: cover;
+}
+
+.game-details-heading {
+  font-size: 64px;
+}
+
+.game-details-back-btn {
+  width: 253px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #A34DFF 2.48%, #6E32B9 101.74%);
+  color: #fff;
+}
+
+.game-details-back-btn:hover {
+  background: linear-gradient(135deg, #7f3dc6 2.48%, #6E32B9 101.74%);
+  cursor: pointer;
+}

@@ -1,0 +1,28 @@
+.game-card-wrapper {
+  width: 384px;
+  height: 300px;
+  border-radius: 20px;
+  background: #1c112b;
+}
+
+.game-card-wrapper:hover {
+  transform: scale(1.085);
+  transition: ease-in-out 0.15s;
+  cursor: pointer;
+}
+
+.game-card-container {
+  padding: 16px 16px 0 16px;
+}
+
+.game-card-image {
+  width: 353px;
+  height: 220px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.game-card-name {
+  color: #fff;
+  text-align: center;
+}

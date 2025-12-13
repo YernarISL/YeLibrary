@@ -1,46 +1,30 @@
-import React, { useState, useEffect } from "react";
-import axios from "axios";
+import React, { useEffect } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { setGameQuery, setGamePage, fetchGames } from "../store/slices/gameSearchSlice";
 import Header from "./Header/Header";
-import SearchResult from "./SearchResults/SearchResult";
+import GamesList from "./GamesList/GamesList";
+import Pagination from "./UI/Pagination/Pagination";
 
 const GameSearch = () => {
-  const [query, setQuery] = useState("");
-  const [games, setGames] = useState([]);
-  const [page, setPage] = useState(1);
-  const [loading, setLoading] = useState(false);
-  const limit = 20;
+  const dispatch = useDispatch();
+
+  const { query, games, page, limit, totalPages, loading } = useSelector(
+    (state) => state.gameSearch
+  );
+
+  const handlePageChange = (newPage) => {
+    dispatch(setGamePage(newPage));
+  };
 
   useEffect(() => {
     if (!query.trim()) return;
-    const fetchGames = async () => {
-      setLoading(true);
-      try {
-        const res = await axios.get(`http://localhost:5000/api/search/games`, {
-          params: {
-            q: query,
-            page: page,
-            limit: limit,
-          },
-        });
-        setGames(res.data.results || []);
-      } catch (error) {
-        console.error(error.message);
-      } finally {
-        setLoading(false);
-      }
-    };
-    fetchGames();
-  }, [query, page]);
+    dispatch(fetchGames({ query, page, limit }));
+  }, [query, page, limit]);
 
   return (
     <div>
-      <Header inputValue={query} setInputValue={setQuery} />
-      <SearchResult
-        games={games}
-        loading={loading}
-        page={page}
-        setPage={setPage}
-      />
+      <GamesList games={games} />
+      <Pagination page={page} onPageChange={handlePageChange} totalPages={totalPages}/>
     </div>
   );
 };

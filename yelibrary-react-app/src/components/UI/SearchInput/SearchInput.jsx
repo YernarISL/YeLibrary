@@ -9,7 +9,7 @@ const SearchInput = ({ value = "", onChange }) => {
         className="search-input"
         type="search"
         value={value}
-        onChange={onChange}
+        onChange={(e) => onChange(e)}
         placeholder="Explore..."
       />
       <button className="search-button">

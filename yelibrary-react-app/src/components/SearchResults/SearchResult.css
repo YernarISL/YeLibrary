@@ -27,7 +27,8 @@
   padding: 10px;
   color: #fff;
   text-align: center;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease-in-out;
+  gap: 10px;
 }
 
 .game-item:hover {
@@ -38,6 +39,7 @@
   width: 100%;
   border-radius: 10px;
 }
+
 
 .pagination-controls {
   display: flex;

@@ -9,7 +9,7 @@ class GameService {
         this.apiKey = GAME_API_KEY; 
     }
 
-    async searchGames(query, page = 1, limit = 20) {
+    async searchGames(query, page = 1, limit = 15) {
         const response = await axios.get(`${this.baseURL}/games`, {
             params: {
                 key: this.apiKey,
@@ -18,8 +18,14 @@ class GameService {
                 page_size: limit,
             }
         })
-        
-        return response.data;
+        const data = response.data;
+        return {
+            games: data.results,
+            totalCount: data.count,
+            page,
+            limit,
+            totalPages: Math.ceil(data.count / limit)
+        }
     }
 
     async getGameDetails(externalId) {

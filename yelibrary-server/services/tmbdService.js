@@ -16,14 +16,7 @@ class TMDBService {
                 }
             });
 
-            return response.data.results.map(movie => ({
-                id: movie.id,
-                title: movie.title,
-                type: 'movie',
-                director: 'TBD', // Would require additional API call to get director info
-                year: new Date(movie.release_date).getFullYear() || 'Unknown',
-                cover: movie.poster_path ? `https://image.tmdb.org/t/p/w500${movie.poster_path}` : null
-            }));
+            return response.data;
         } catch (error) {
             console.error('TMDB search error:', error);
             return [];

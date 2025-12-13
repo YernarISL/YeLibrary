@@ -1,0 +1,67 @@
+.sign-up-page-wrapper {
+  position: absolute;
+  z-index: -1;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../../assets/LibBackground.jpg");
+  width: 100%;
+  height: max-content;
+}
+
+.sign-up-page-container {
+  margin: 32px 120px 0;
+}
+
+.sign-up-container {
+  margin: 0 auto;
+  padding: 40px 64px;
+  max-width: 600px;
+  height: 700px;
+  border-radius: 15px;
+  background-color: #000;
+  color: #fff;
+}
+
+.sign-up-background-image {
+  position: absolute;
+  z-index: -1;
+  filter: brightness(50%);
+}
+
+.sign-up-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.sign-up-form-container input {
+  width: 472px;
+  height: 64px;
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  background: none;
+  color: #fff;
+}
+
+.sign-up-btn {
+  padding: 16px 204px;
+  font-size: 1em;
+  font-weight: 600;
+  border: none;
+  border-radius: 32px;
+  background-color: #35137a;
+  color: #fff;
+}
+
+.sign-up-btn:hover {
+  cursor: pointer;
+  background-color: #2a0f60;
+}
+
+.sign-up-logo-heading,
+.sign-up-header {
+  font-size: 32px;
+  font-weight: 800;
+  color: #fff;
+  padding-bottom: 32px;
+}

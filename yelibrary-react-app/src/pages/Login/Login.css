@@ -1,0 +1,129 @@
+.login-page-wrapper {
+  position: absolute;
+  z-index: -1;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../../assets/LibBackground.jpg");
+  width: 100%;
+  height: max-content;
+}
+
+.login-page-container {
+  margin: 32px 120px 0;
+}
+
+.login-container {
+  margin: 0 auto;
+  padding: 40px 64px;
+  max-width: 600px;
+  height: 700px;
+  border-radius: 15px;
+  background-color: #000;
+  color: #fff;
+}
+
+.login-background-image {
+  position: absolute;
+  z-index: -1;
+  filter: brightness(50%);
+}
+
+.login-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.login-form-container input {
+  width: 472px;
+  height: 64px;
+  border: 1px solid #d9d9d9;
+  border-radius: 15px;
+  background: none;
+  color: #fff;
+}
+
+.login-btn {
+  padding: 16px 204px;
+  font-size: 1em;
+  font-weight: 600;
+  border: none;
+  border-radius: 32px;
+  background-color: #35137a;
+  color: #fff;
+}
+
+.login-btn:hover {
+  cursor: pointer;
+  background-color: #2a0f60;
+}
+
+.login-logo-heading,
+.login-header {
+  font-size: 32px;
+  font-weight: 800;
+  color: #fff;
+  padding-bottom: 32px;
+}
+
+/* Container for the button, often a wrapper div */
+.google-btn-container {
+    display: inline-block; /* Allows the container to wrap the button snugly */
+    /* You can add margin/padding here if needed */
+}
+
+/* The primary button styles */
+.google-login-button {
+    width: 232px;
+    height: 42px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px; 
+    font-weight: 500; /* Medium weight for readability */
+    color: #424242; /* Dark text color */
+    
+    /* Appearance */
+    background-color: #ffffff; /* White background */
+    border: 1px solid #dadce0; /* Light gray border */
+    border-radius: 15px; /* Slightly rounded corners */
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.06), 0 1px 0 0 rgba(0, 0, 0, 0.06);
+    
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* Hover Effect */
+.google-login-button:hover {
+    background-color: #e7e7e7; /* Slightly darker background on hover */
+    box-shadow: 0 3px 6px 0 rgba(0, 0, 0, 0.1), 0 2px 0 0 rgba(0, 0, 0, 0.1);
+}
+
+/* The Google Icon container/area */
+.google-icon-wrapper {
+    /* Icon area sizing */
+    width: 40px; /* Slightly less than button height for balance */
+    height: 100%; /* Take full button height */
+    
+    /* Centering the icon */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* Separator line */
+    border-right: 1px solid #dadce0;
+    margin-right: 10px; /* Space between the icon and the text */
+}
+
+/* Styles for the actual icon (assuming it's an SVG or an <img> tag) */
+.google-icon {
+    width: 18px; /* A good size for the icon */
+    height: 18px;
+    vertical-align: middle;
+}
+
+.login-error {
+    margin-top: 16px;
+    text-align: center;
+}

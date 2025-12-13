@@ -1,0 +1,49 @@
+.book-details-page-wrapper {
+  padding: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.book-details-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.book-details-left-container {
+  flex: 1;
+}
+
+.book-details-heading {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.book-details-left-container p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.book-details-back-btn {
+  margin-top: 20px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  font-size: 15px;
+}
+
+.book-details-right-container {
+  flex: 0.6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.book-cover-image {
+  max-width: 350px;
+  border-radius: 12px;
+  object-fit: cover;
+}

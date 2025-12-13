@@ -1,5 +1,7 @@
 import React from "react";
 import "./SearchResult.css";
+import { NavLink } from "react-router";
+import { useParams } from "react-router";
 
 const SearchResult = ({ games, loading, page, setPage }) => {
   if (loading) {
@@ -20,7 +22,7 @@ const SearchResult = ({ games, loading, page, setPage }) => {
               alt={game.name}
               className="game-image"
             />
-            <div className="game-title">{game.name}</div>
+            <div className="game-title"><NavLink to={`/details/${game.id}`}>{game.name}</NavLink></div>
           </li>
         ))}
       </ul>
